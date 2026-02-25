@@ -1,0 +1,14 @@
+spring:
+  jpa:
+    show-sql: false
+
+app:
+  jwt:
+    access-token-expiration-ms: 600000
+  features:
+    email-verification: true
+
+logging:
+  level:
+    root: WARN
+    com.springstarterkit: INFO
